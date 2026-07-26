@@ -7,12 +7,6 @@ Instead of sending the entire database schema to the language model, the system 
 
 ---
 
-# 📸 Demo
-
-> Add screenshots or GIFs here.
-
----
-
 # 🚀 Features
 
 - Natural Language → SQL
