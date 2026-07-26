@@ -1,5 +1,5 @@
 
-# 🏎️ Formula 1 Text-to-SQL using Large Language Models
+#  Formula 1 Text-to-SQL using Large Language Models
 
 A Natural Language to SQL application that enables users to query a Formula 1 SQLite database using plain English.
 
@@ -7,7 +7,7 @@ Instead of sending the entire database schema to the language model, the system 
 
 ---
 
-# 🚀 Features
+#  Features
 
 - Natural Language → SQL
 - Semantic table retrieval using Sentence Transformers
@@ -22,7 +22,7 @@ Instead of sending the entire database schema to the language model, the system 
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```text
                 User Question
@@ -54,7 +54,7 @@ Instead of sending the entire database schema to the language model, the system 
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```text
 chat_with_data/
@@ -73,7 +73,7 @@ chat_with_data/
 
 ---
 
-# ⚙️ Technologies
+#  Technologies
 
 - Python
 - Streamlit
@@ -87,7 +87,7 @@ chat_with_data/
 
 ---
 
-# 🔍 How It Works
+#  How It Works
 
 ## 1. User Question
 
@@ -195,7 +195,7 @@ The results are displayed directly inside the Streamlit application.
 
 ---
 
-# 🧠 Semantic Table Retrieval
+#  Semantic Table Retrieval
 
 Instead of searching the entire database, only the relevant tables are selected.
 
@@ -237,7 +237,7 @@ Automatic relationship expansion ensures that any required intermediate tables a
 
 ---
 
-# 💻 Example
+#  Example
 
 Question
 
@@ -258,7 +258,7 @@ ON r.circuitId = c.circuitId;
 
 ---
 
-# 📦 Main Components
+#  Main Components
 
 | Module | Description |
 |---------|-------------|
@@ -271,7 +271,7 @@ ON r.circuitId = c.circuitId;
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 - Database documentation retrieval
 - SQL self-correction loop
@@ -286,7 +286,7 @@ ON r.circuitId = c.circuitId;
 
 ---
 
-# ▶️ Installation
+#  Installation
 
 ```bash
 git clone https://github.com/your_username/chat_with_data.git
@@ -300,7 +300,7 @@ streamlit run app.py
 
 ---
 
-# 📋 Requirements
+#  Requirements
 
 ```text
 streamlit
@@ -314,7 +314,7 @@ sqlite3
 
 ---
 
-# ⭐ Key Highlights
+#  Key Highlights
 
 - Large Language Models (LLMs)
 - Natural Language to SQL
@@ -329,7 +329,7 @@ sqlite3
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Karim Kesba**
 
